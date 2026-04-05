@@ -2,14 +2,14 @@
 import PackageDescription
 
 let package = Package(
-    name: "VoiceInput",
+    name: "VoiceScribe",
     platforms: [
         .macOS(.v14)
     ],
     targets: [
         .executableTarget(
-            name: "VoiceInput",
-            path: "Sources/VoiceInput",
+            name: "VoiceScribe",
+            path: "Sources/VoiceScribe",
             resources: [
                 .process("Resources")
             ]

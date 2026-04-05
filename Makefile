@@ -1,6 +1,6 @@
 APP_NAME    = VoiceScribe
 BUNDLE_ID   = com.voicescribe.app
-SRC_DIR     = Sources/VoiceInput
+SRC_DIR     = Sources/VoiceScribe
 BUILD_DIR   = build
 APP_BUNDLE  = $(BUILD_DIR)/$(APP_NAME).app
 INSTALL_DIR = /Applications
