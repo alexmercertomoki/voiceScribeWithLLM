@@ -70,6 +70,7 @@ Sources/VoiceScribe/
     └── AppIcon.icns
 ```
 
-## License
+## Copyright
 
-MIT
+© Bilei Huang (CMU MISM | Ex-Google, Meta SWE)
+All rights reserved.
