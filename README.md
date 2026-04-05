@@ -54,7 +54,7 @@ Enable via the menubar icon → **LLM Refinement → Settings...**
 ## Project Structure
 
 ```
-Sources/VoiceInput/
+Sources/VoiceScribe/
 ├── main.swift                  # App entry point
 ├── AppDelegate.swift           # Menubar setup, language selection
 ├── AudioRecorder.swift         # AVAudioEngine recording + RMS metering
